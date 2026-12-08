@@ -2,6 +2,15 @@
 
 Overview of the newest features in Nuxt Neon module.
 
+## v0.9.2
+
+`2026-12-08`
+
+- docs: fix the connection string description to match reality
+- chore: some minor internal codebase adjustments
+- build: experimental [`AgentCreed`](https://github.com/AloisSeckar/AgentCreed) methodology for AI-assisted development introduced to project
+- build: bump Nuxt to `4.7.1` + update other deps (as of `2026-12-08`)
+
 ## v0.9.1
 
 `2026-10-29`
