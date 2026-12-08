@@ -38,22 +38,22 @@
     "test:types:client": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "@neondatabase/serverless": "1.2.0",
-    "@nuxt/kit": "4.6.3",
-    "valibot": "1.5.0"
+    "@neondatabase/serverless": "1.2.2",
+    "@nuxt/kit": " 4.7.1",
+    "valibot": "1.6.0"
   },
   "devDependencies": {
-    "@nuxt/devtools": "^4.0.0",
+    "@nuxt/devtools": "^4.3.0",
     "@nuxt/eslint-config": "^1.17.0",
-    "@nuxt/module-builder": "^1.0.3",
-    "@nuxt/schema": "4.6.3",
+    "@nuxt/module-builder": "^1.0.4",
+    "@nuxt/schema": " 4.7.1",
     "@types/node": "^26.6.0",
     "changelogen": "^0.6.2",
-    "eslint": "^10.13.0",
-    "nuxt": "4.6.3",
-    "nuxt-spec": "^0.4.1",
+    "eslint": "^10.16.0",
+    "nuxt": " 4.7.1",
+    "nuxt-spec": "^0.4.3",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.3.13"
+    "vue-tsc": "^3.3.14"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.26.0"
 }
