@@ -108,7 +108,6 @@ export const useNeonServer = () => {
         return 'OK'
       } else {
         console.debug(ret)
-        // TODO can we extract more detailed error cause from within the driver response?
         return await getGenericError('useNeonServer().insert', 'INSERT operation failed')
       }
     } catch (err) {
@@ -133,7 +132,6 @@ export const useNeonServer = () => {
       if (ret.length === 0) {
         return 'OK'
       } else {
-      // TODO can we extract more detailed error cause from within the driver response?
         return await getGenericError('useNeonServer().update', 'UPDATE operation failed')
       }
     } catch (err) {
@@ -159,7 +157,6 @@ export const useNeonServer = () => {
         return 'OK'
       } else {
         console.debug(ret)
-        // TODO can we extract more detailed error cause from within the driver response?
         return await getGenericError('/api/_neon/delete', 'DELETE operation failed')
       }
     } catch (err) {

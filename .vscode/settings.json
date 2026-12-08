@@ -12,6 +12,7 @@
     "git stash drop": false,
     "git stash clear": false,
     "date -u +%Y-%m-%dT%H:%M:%SZ": true,
-    "Get-Date -Format o": true
+    "Get-Date -Format o": true,
+    "date +%Y-%m-%dT%H:%M:%S%z": true
   }
 }

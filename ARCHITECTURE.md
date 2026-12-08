@@ -69,7 +69,7 @@ data/                             Sample SQL datasets
 - Pure logic lives in `helpers/*.ts` files without `#imports`, so unit tests can import them. Wrapper files that need Nuxt context import from `#imports`.
 - Utilities used by auto-imports are registered in `src/module.ts` with `addImports` and `addServerImports`.
 - Code follows the ESLint stylistic config. `} else {` stays on one line.
-- SQL endpoints check `isNeonEndpointAllowed()` first. The status endpoint is not gated.
+- SQL endpoints check `isNeonEndpointAllowed()` before running a query. The status endpoint is not gated.
 
 ## Quick Commands
 

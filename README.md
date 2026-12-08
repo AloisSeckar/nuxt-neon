@@ -32,9 +32,9 @@ Nuxt Neon will construct a PostgreSQL connection string based on given values:
 `postgresql://${NUXT_NEON_USER}:${NUXT_NEON_PASS}@${NUXT_NEON_HOST}.neon.tech/${NUXT_NEON_DB}`
 ```
 
-Settings are used to initialize the [Neon serverless driver](https://neon.tech/docs/serverless/serverless-driver) object initialized on the Nuxt server.
+Settings are used to initialize the [Neon serverless driver](https://neon.tech/docs/serverless/serverless-driver) object on the Nuxt server.
 
-**NOTE:** Sensitive connection data are sealed within the Nuxt server (Nitro). The only public property might be the database name (if you pick the public variant). On the other hand, this means you cannot use **Nuxt Neon** in static builds and deploy without JS runtime.
+**NOTE:** Sensitive connection data are sealed within the Nuxt server (Nitro). The public runtime config holds only the database name and non-sensitive settings (SSL mode, debug flags, exposed endpoints). On the other hand, this means you cannot use **Nuxt Neon** in static builds and deploy without JS runtime.
 
 That's it! Your Nuxt app is now connected to a Neon database instance ✨
 
